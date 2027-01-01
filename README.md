@@ -4,7 +4,11 @@
 
 我写这个工具，是为了让第 3 页那个孤零零的句号回到第 2 页，也为了让「第 1 章」终于从第 1 页开始。
 
-把老师的格式要求交给 Codex，或者直接用 Python 在本地生成 Word 起稿模板。
+### 赶着交作业？先拿 Word 模板
+
+[下载小作业模板](https://github.com/Zwell2023/kezuoye/raw/refs/heads/main/templates/homework.docx)　·　[下载说明书正文模板](https://github.com/Zwell2023/kezuoye/raw/refs/heads/main/templates/report.docx)　·　[三个排版场景](examples/scenarios.md)
+
+两份 .docx 都能直接打开改字，不需要 Python 或 Codex。小作业一页起步，说明书正文含两章示例、三级标题和页码。已有文档想按老师的要求整理，可以试试下面的 Codex 技能。
 
 | 你要做什么 | 选哪条路 | 能得到什么 |
 | --- | --- | --- |

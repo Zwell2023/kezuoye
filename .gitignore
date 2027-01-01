@@ -8,3 +8,5 @@ __pycache__/
 *.dwg
 ~$*
 .DS_Store
+!templates/homework.docx
+!templates/report.docx
